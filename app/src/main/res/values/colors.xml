@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+
+    <color name="ep_primary">#1565C0</color>
+    <color name="ep_primary_dark">#0D47A1</color>
+    <color name="ep_secondary">#42A5F5</color>
+    <color name="ep_background">#F4F7FC</color>
+    <color name="ep_surface">#FFFFFF</color>
+    <color name="ep_text">#172B4D</color>
+    <color name="ep_text_secondary">#64748B</color>
+    <color name="ep_border">#E2E8F0</color>
+    <color name="ep_success">#16A34A</color>
+    <color name="ep_error">#DC2626</color>
+</resources>

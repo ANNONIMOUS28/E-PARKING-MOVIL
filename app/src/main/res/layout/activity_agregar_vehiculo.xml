@@ -1,0 +1,148 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/mainAgregarVehiculo"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#F5F7FA">
+
+    <ScrollView
+        android:layout_width="0dp"
+        android:layout_height="0dp"
+        android:fillViewport="true"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:padding="24dp">
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="20dp"
+                android:text="Agregar vehículo"
+                android:textColor="#1E3A5F"
+                android:textSize="27sp"
+                android:textStyle="bold" />
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="6dp"
+                android:layout_marginBottom="24dp"
+                android:text="Completa la información para registrar tu vehículo."
+                android:textColor="#687586"
+                android:textSize="14sp" />
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Placa"
+                android:textColor="#344054"
+                android:textStyle="bold" />
+
+            <EditText
+                android:id="@+id/etPlaca"
+                android:layout_width="match_parent"
+                android:layout_height="54dp"
+                android:layout_marginTop="7dp"
+                android:backgroundTint="#AAB5C2"
+                android:hint="Ej. ABC123"
+                android:inputType="textCapCharacters"
+                android:maxLength="10"
+                android:padding="12dp"
+                android:textColor="#202A36"
+                android:textColorHint="#929EAA" />
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="18dp"
+                android:text="Tipo de vehículo"
+                android:textColor="#344054"
+                android:textStyle="bold" />
+
+            <EditText
+                android:id="@+id/etTipo"
+                android:layout_width="match_parent"
+                android:layout_height="54dp"
+                android:layout_marginTop="7dp"
+                android:backgroundTint="#AAB5C2"
+                android:hint="Ej. Automóvil, motocicleta"
+                android:inputType="textCapSentences"
+                android:padding="12dp"
+                android:textColor="#202A36"
+                android:textColorHint="#929EAA" />
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="18dp"
+                android:text="Color"
+                android:textColor="#344054"
+                android:textStyle="bold" />
+
+            <EditText
+                android:id="@+id/etColor"
+                android:layout_width="match_parent"
+                android:layout_height="54dp"
+                android:layout_marginTop="7dp"
+                android:backgroundTint="#AAB5C2"
+                android:hint="Ej. Blanco"
+                android:inputType="textCapSentences"
+                android:padding="12dp"
+                android:textColor="#202A36"
+                android:textColorHint="#929EAA" />
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="18dp"
+                android:text="Propietario"
+                android:textColor="#344054"
+                android:textStyle="bold" />
+
+            <EditText
+                android:id="@+id/etPropietario"
+                android:layout_width="match_parent"
+                android:layout_height="54dp"
+                android:layout_marginTop="7dp"
+                android:backgroundTint="#AAB5C2"
+                android:hint="Nombre del propietario"
+                android:inputType="textCapWords"
+                android:padding="12dp"
+                android:textColor="#202A36"
+                android:textColorHint="#929EAA" />
+
+            <Button
+                android:id="@+id/btnGuardarVehiculo"
+                android:layout_width="match_parent"
+                android:layout_height="55dp"
+                android:layout_marginTop="30dp"
+                android:backgroundTint="#1E3A5F"
+                android:text="Guardar vehículo"
+                android:textAllCaps="false"
+                android:textColor="#FFFFFF"
+                android:textSize="16sp"
+                android:textStyle="bold" />
+
+            <Button
+                android:id="@+id/btnCancelarVehiculo"
+                android:layout_width="match_parent"
+                android:layout_height="50dp"
+                android:layout_marginTop="8dp"
+                android:backgroundTint="#E5EAF0"
+                android:text="Cancelar"
+                android:textAllCaps="false"
+                android:textColor="#344054" />
+
+        </LinearLayout>
+    </ScrollView>
+
+</androidx.constraintlayout.widget.ConstraintLayout>

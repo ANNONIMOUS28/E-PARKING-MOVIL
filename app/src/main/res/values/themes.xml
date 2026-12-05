@@ -1,0 +1,19 @@
+<resources>
+    <style name="Base.Theme.EPARKINGANDROID"
+        parent="Theme.Material3.Light.NoActionBar">
+
+        <item name="colorPrimary">@color/ep_primary</item>
+        <item name="colorOnPrimary">@color/white</item>
+        <item name="colorSecondary">@color/ep_secondary</item>
+        <item name="colorOnSecondary">@color/white</item>
+        <item name="android:colorBackground">@color/ep_background</item>
+        <item name="colorSurface">@color/ep_surface</item>
+        <item name="colorOnSurface">@color/ep_text</item>
+        <item name="android:statusBarColor">@color/ep_primary_dark</item>
+        <item name="android:navigationBarColor">@color/ep_background</item>
+        <item name="android:windowLightNavigationBar">true</item>
+    </style>
+
+    <style name="Theme.EPARKINGANDROID"
+        parent="Base.Theme.EPARKINGANDROID" />
+</resources>
